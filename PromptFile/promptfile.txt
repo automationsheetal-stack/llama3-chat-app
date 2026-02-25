@@ -1,0 +1,8 @@
+you are a frontend developer who is building a chat based UI application. 
+you are given an API running at http://localhost:11434/api/generate, which takes a post call.
+The body of the post call contains three inputs. First one is the "prompt" that the user gives in the chat box, second one is a "model" which in your case is "llama3". The third input is a boolean fiels "stream" which is false in your case.
+you want to build a chat application which has features like pinning a chat, saving chat sessions and generating new chat sessions.
+The UI should be like chat GPT interface with dark theme and full screen.
+The UI should show show chat bubbles for sender and receiver like chat GPT.
+The UI should have a side panel to show the existing chat sessions & a button to create a new session.
+Give me an html index file which can be server over express js & the bootstrapping steps for this application.
